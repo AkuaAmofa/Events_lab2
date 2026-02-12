@@ -3,7 +3,7 @@
 define('DB_HOST', 'localhost');
 define('DB_USER', 'akua.amofa');
 define('DB_PASS', 'akua.amofa');
-define('DB_NAME', 'events_db');
+define('DB_NAME', 'mobileapps_2026B_akua_amofa');
 
 // Create database connection
 function getDBConnection() {
